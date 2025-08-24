@@ -1,0 +1,11 @@
+# requirements.txt
+google-adk
+
+#vertex AI for multimodal agent
+google-generative-ai
+
+
+litellm
+yfinacnce
+psutil
+python-dotenv
